@@ -1,0 +1,980 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/"
+     xml:base="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:ecommerce="http://www.exemple.org/ontologies/ecommerce#">
+    <owl:Ontology rdf:about="http://www.exemple.org/ontologies/ecommerce"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aAdresse -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aAdresse">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#adresseDe"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aAvis -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aAvis">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#avisSur"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aLivraison -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aLivraison">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#livraisonDe"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aMarque -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aMarque">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#marqueDe"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Marque"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aPanier -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aPanier">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#appartientAClient"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Panier"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aPromotion -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aPromotion">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#promotionDe"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Promotion"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#aSousCategorie -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#aSousCategorie">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#sousCategorieDe"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#adresseDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#adresseDe">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#adresseDeLivraison -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#adresseDeLivraison">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#livreA"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ajouteAuPanier -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#ajouteAuPanier">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#estDansPanier"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Panier"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#appartientACategorie -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#appartientACategorie">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#contientProduit"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#appartientAClient -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#appartientAClient">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Panier"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#assure -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#assure">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#assureePar"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Transporteur"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#assureePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#assureePar">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Transporteur"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#avisSur -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#avisSur">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#concerneProduit -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#concerneProduit">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#estCommandeDans"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#contient -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#contient">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#estPartieDe"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#contientProduit -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#contientProduit">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estCommandeDans -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estCommandeDans">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estDansPanier -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estDansPanier">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Panier"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estPartieDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estPartieDe">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estPasseePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estPasseePar">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#passeCommande"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estRedigePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estRedigePar">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#redigeAvis"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estReglePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estReglePar">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#regle"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#estVenduPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#estVenduPar">
+        <owl:inverseOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#vend"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Vendeur"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#livraisonDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#livraisonDe">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#livreA -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#livreA">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#marqueDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#marqueDe">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Marque"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#passeCommande -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#passeCommande">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#promotionDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#promotionDe">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Promotion"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#redigeAvis -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#redigeAvis">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#regle -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#regle">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#sousCategorieDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#sousCategorieDe">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#vend -->
+
+    <owl:ObjectProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#vend">
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Vendeur"/>
+        <rdfs:range rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#dateCommande -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#dateCommande">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#email -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#email">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#montantTotal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#montantTotal">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#nom -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#nom">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#nomProduit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#nomProduit">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#note -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#note">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#prenom -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#prenom">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#prix -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#prix">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#statutCommande -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#statutCommande">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#stock -->
+
+    <owl:DatatypeProperty rdf:about="http://www.exemple.org/ontologies/ecommerce#stock">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.exemple.org/ontologies/ecommerce#ProduitPhysique"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Adresse -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Avis -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Categorie -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Client -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Client">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+        <owl:disjointWith rdf:resource="http://www.exemple.org/ontologies/ecommerce#Vendeur"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ClientActif -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#ClientActif">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ClientFidele -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#ClientFidele">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#Client"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.exemple.org/ontologies/ecommerce#passeCommande"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Commande -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#LigneDeCommande -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Livraison -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Marque -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Marque"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Paiement -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#PaiementALaLivraison -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementALaLivraison">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#PaiementParCarte -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementParCarte">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#PaiementPayPal -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementPayPal">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Paiement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Panier -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Panier"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Personne -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Produit -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Produit">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#ProduitNumerique"/>
+                    <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#ProduitPhysique"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ProduitEnPromotion -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#ProduitEnPromotion">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.exemple.org/ontologies/ecommerce#aPromotion"/>
+                        <owl:someValuesFrom rdf:resource="http://www.exemple.org/ontologies/ecommerce#Promotion"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ProduitNumerique -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#ProduitNumerique">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <owl:disjointWith rdf:resource="http://www.exemple.org/ontologies/ecommerce#ProduitPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#ProduitPhysique -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#ProduitPhysique">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Promotion -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Promotion"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Transporteur -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Transporteur"/>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Vendeur -->
+
+    <owl:Class rdf:about="http://www.exemple.org/ontologies/ecommerce#Vendeur">
+        <rdfs:subClassOf rdf:resource="http://www.exemple.org/ontologies/ecommerce#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#AV001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#AV001">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Avis"/>
+        <ecommerce:avisSur rdf:resource="http://www.exemple.org/ontologies/ecommerce#LaptopHP15"/>
+        <ecommerce:note rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</ecommerce:note>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#AdrTizi -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#AdrTizi">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Adresse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Amina -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#Amina">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+        <ecommerce:passeCommande rdf:resource="http://www.exemple.org/ontologies/ecommerce#CMD001"/>
+        <ecommerce:passeCommande rdf:resource="http://www.exemple.org/ontologies/ecommerce#CMD002"/>
+        <ecommerce:passeCommande rdf:resource="http://www.exemple.org/ontologies/ecommerce#CMD003"/>
+        <ecommerce:redigeAvis rdf:resource="http://www.exemple.org/ontologies/ecommerce#AV001"/>
+        <ecommerce:email>amina@mail.dz</ecommerce:email>
+        <ecommerce:nom>Benali</ecommerce:nom>
+        <ecommerce:prenom>Amina</ecommerce:prenom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#CMD001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD001">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+        <ecommerce:aLivraison rdf:resource="http://www.exemple.org/ontologies/ecommerce#LIV001"/>
+        <ecommerce:contient rdf:resource="http://www.exemple.org/ontologies/ecommerce#LC001"/>
+        <ecommerce:estReglePar rdf:resource="http://www.exemple.org/ontologies/ecommerce#PAY001"/>
+        <ecommerce:dateCommande rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-05T10:30:00</ecommerce:dateCommande>
+        <ecommerce:montantTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">85000</ecommerce:montantTotal>
+        <ecommerce:statutCommande>Livree</ecommerce:statutCommande>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#CMD002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD002">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#CMD003 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD003">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Commande"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#EbookOWL -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#EbookOWL">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#ProduitNumerique"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#HP -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#HP">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Marque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Informatique -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#Informatique">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Categorie"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Karim -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#Karim">
+        <ecommerce:nom>Saidi</ecommerce:nom>
+        <ecommerce:prenom>Karim</ecommerce:prenom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#LC001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#LC001">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#LigneDeCommande"/>
+        <ecommerce:concerneProduit rdf:resource="http://www.exemple.org/ontologies/ecommerce#LaptopHP15"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#LIV001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#LIV001">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Livraison"/>
+        <ecommerce:assureePar rdf:resource="http://www.exemple.org/ontologies/ecommerce#Yalidine"/>
+        <ecommerce:livreA rdf:resource="http://www.exemple.org/ontologies/ecommerce#AdrTizi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#LaptopHP15 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#LaptopHP15">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Produit"/>
+        <ecommerce:aMarque rdf:resource="http://www.exemple.org/ontologies/ecommerce#HP"/>
+        <ecommerce:aPromotion rdf:resource="http://www.exemple.org/ontologies/ecommerce#PromoBF"/>
+        <ecommerce:appartientACategorie rdf:resource="http://www.exemple.org/ontologies/ecommerce#Informatique"/>
+        <ecommerce:estVenduPar rdf:resource="http://www.exemple.org/ontologies/ecommerce#TechDZ"/>
+        <ecommerce:nom>Laptop HP 15</ecommerce:nom>
+        <ecommerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">85000</ecommerce:prix>
+        <ecommerce:stock rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</ecommerce:stock>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#PAY001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#PAY001">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#PaiementParCarte"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#PromoBF -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#PromoBF">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Promotion"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#SamsungA54 -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#SamsungA54">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#ProduitPhysique"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#TechDZ -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#TechDZ">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Vendeur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.exemple.org/ontologies/ecommerce#Yalidine -->
+
+    <owl:NamedIndividual rdf:about="http://www.exemple.org/ontologies/ecommerce#Yalidine">
+        <rdf:type rdf:resource="http://www.exemple.org/ontologies/ecommerce#Transporteur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementALaLivraison"/>
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementParCarte"/>
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#PaiementPayPal"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD001"/>
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD002"/>
+            <rdf:Description rdf:about="http://www.exemple.org/ontologies/ecommerce#CMD003"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/o">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R1_ClientActif</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.exemple.org/ontologies/ecommerce#Client"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.exemple.org/ontologies/ecommerce#passeCommande"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/o"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.exemple.org/ontologies/ecommerce#statutCommande"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/o"/>
+                                        <swrl:argument2>Livree</swrl:argument2>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.exemple.org/ontologies/ecommerce#ClientActif"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

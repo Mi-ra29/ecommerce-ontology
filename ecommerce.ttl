@@ -1,0 +1,661 @@
+@prefix : <http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix swrl: <http://www.w3.org/2003/11/swrl#> .
+@prefix swrla: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix swrlb: <http://www.w3.org/2003/11/swrlb#> .
+@prefix ecommerce: <http://www.exemple.org/ontologies/ecommerce#> .
+@base <http://www.semanticweb.org/sm-teachpro/ontologies/2026/10/untitled-ontology-5/> .
+
+<http://www.exemple.org/ontologies/ecommerce> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+swrla:isRuleEnabled rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.exemple.org/ontologies/ecommerce#aAdresse
+ecommerce:aAdresse rdf:type owl:ObjectProperty ;
+                   owl:inverseOf ecommerce:adresseDe ;
+                   rdfs:domain ecommerce:Client ;
+                   rdfs:range ecommerce:Adresse .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aAvis
+ecommerce:aAvis rdf:type owl:ObjectProperty ;
+                owl:inverseOf ecommerce:avisSur ;
+                rdfs:domain ecommerce:Produit ;
+                rdfs:range ecommerce:Avis .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aLivraison
+ecommerce:aLivraison rdf:type owl:ObjectProperty ;
+                     owl:inverseOf ecommerce:livraisonDe ;
+                     rdf:type owl:FunctionalProperty ;
+                     rdfs:domain ecommerce:Commande ;
+                     rdfs:range ecommerce:Livraison .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aMarque
+ecommerce:aMarque rdf:type owl:ObjectProperty ;
+                  owl:inverseOf ecommerce:marqueDe ;
+                  rdf:type owl:FunctionalProperty ;
+                  rdfs:domain ecommerce:Produit ;
+                  rdfs:range ecommerce:Marque .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aPanier
+ecommerce:aPanier rdf:type owl:ObjectProperty ;
+                  owl:inverseOf ecommerce:appartientAClient ;
+                  rdf:type owl:FunctionalProperty ;
+                  rdfs:domain ecommerce:Client ;
+                  rdfs:range ecommerce:Panier .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aPromotion
+ecommerce:aPromotion rdf:type owl:ObjectProperty ;
+                     owl:inverseOf ecommerce:promotionDe ;
+                     rdfs:domain ecommerce:Produit ;
+                     rdfs:range ecommerce:Promotion .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#aSousCategorie
+ecommerce:aSousCategorie rdf:type owl:ObjectProperty ;
+                         owl:inverseOf ecommerce:sousCategorieDe ;
+                         rdfs:domain ecommerce:Categorie ;
+                         rdfs:range ecommerce:Categorie .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#adresseDe
+ecommerce:adresseDe rdf:type owl:ObjectProperty ;
+                    rdfs:domain ecommerce:Adresse ;
+                    rdfs:range ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#adresseDeLivraison
+ecommerce:adresseDeLivraison rdf:type owl:ObjectProperty ;
+                             owl:inverseOf ecommerce:livreA ;
+                             rdfs:domain ecommerce:Adresse ;
+                             rdfs:range ecommerce:Livraison .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ajouteAuPanier
+ecommerce:ajouteAuPanier rdf:type owl:ObjectProperty ;
+                         owl:inverseOf ecommerce:estDansPanier ;
+                         rdfs:domain ecommerce:Panier ;
+                         rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#appartientACategorie
+ecommerce:appartientACategorie rdf:type owl:ObjectProperty ;
+                               owl:inverseOf ecommerce:contientProduit ;
+                               rdf:type owl:FunctionalProperty ;
+                               rdfs:domain ecommerce:Produit ;
+                               rdfs:range ecommerce:Categorie .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#appartientAClient
+ecommerce:appartientAClient rdf:type owl:ObjectProperty ,
+                                     owl:FunctionalProperty ;
+                            rdfs:domain ecommerce:Panier ;
+                            rdfs:range ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#assure
+ecommerce:assure rdf:type owl:ObjectProperty ;
+                 owl:inverseOf ecommerce:assureePar ;
+                 rdfs:domain ecommerce:Transporteur ;
+                 rdfs:range ecommerce:Livraison .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#assureePar
+ecommerce:assureePar rdf:type owl:ObjectProperty ,
+                              owl:FunctionalProperty ;
+                     rdfs:domain ecommerce:Livraison ;
+                     rdfs:range ecommerce:Transporteur .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#avisSur
+ecommerce:avisSur rdf:type owl:ObjectProperty ,
+                           owl:FunctionalProperty ;
+                  rdfs:domain ecommerce:Avis ;
+                  rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#concerneProduit
+ecommerce:concerneProduit rdf:type owl:ObjectProperty ;
+                          owl:inverseOf ecommerce:estCommandeDans ;
+                          rdf:type owl:FunctionalProperty ;
+                          rdfs:domain ecommerce:LigneDeCommande ;
+                          rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#contient
+ecommerce:contient rdf:type owl:ObjectProperty ;
+                   owl:inverseOf ecommerce:estPartieDe ;
+                   rdfs:domain ecommerce:Commande ;
+                   rdfs:range ecommerce:LigneDeCommande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#contientProduit
+ecommerce:contientProduit rdf:type owl:ObjectProperty ;
+                          rdfs:domain ecommerce:Categorie ;
+                          rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estCommandeDans
+ecommerce:estCommandeDans rdf:type owl:ObjectProperty ;
+                          rdfs:domain ecommerce:Produit ;
+                          rdfs:range ecommerce:LigneDeCommande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estDansPanier
+ecommerce:estDansPanier rdf:type owl:ObjectProperty ;
+                        rdfs:domain ecommerce:Produit ;
+                        rdfs:range ecommerce:Panier .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estPartieDe
+ecommerce:estPartieDe rdf:type owl:ObjectProperty ,
+                               owl:FunctionalProperty ;
+                      rdfs:domain ecommerce:LigneDeCommande ;
+                      rdfs:range ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estPasseePar
+ecommerce:estPasseePar rdf:type owl:ObjectProperty ;
+                       owl:inverseOf ecommerce:passeCommande ;
+                       rdf:type owl:FunctionalProperty ;
+                       rdfs:domain ecommerce:Commande ;
+                       rdfs:range ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estRedigePar
+ecommerce:estRedigePar rdf:type owl:ObjectProperty ;
+                       owl:inverseOf ecommerce:redigeAvis ;
+                       rdf:type owl:FunctionalProperty ;
+                       rdfs:domain ecommerce:Avis ;
+                       rdfs:range ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estReglePar
+ecommerce:estReglePar rdf:type owl:ObjectProperty ;
+                      owl:inverseOf ecommerce:regle ;
+                      rdf:type owl:FunctionalProperty ;
+                      rdfs:domain ecommerce:Commande ;
+                      rdfs:range ecommerce:Paiement .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#estVenduPar
+ecommerce:estVenduPar rdf:type owl:ObjectProperty ;
+                      owl:inverseOf ecommerce:vend ;
+                      rdf:type owl:FunctionalProperty ;
+                      rdfs:domain ecommerce:Produit ;
+                      rdfs:range ecommerce:Vendeur .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#livraisonDe
+ecommerce:livraisonDe rdf:type owl:ObjectProperty ;
+                      rdfs:domain ecommerce:Livraison ;
+                      rdfs:range ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#livreA
+ecommerce:livreA rdf:type owl:ObjectProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ecommerce:Livraison ;
+                 rdfs:range ecommerce:Adresse .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#marqueDe
+ecommerce:marqueDe rdf:type owl:ObjectProperty ;
+                   rdfs:domain ecommerce:Marque ;
+                   rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#passeCommande
+ecommerce:passeCommande rdf:type owl:ObjectProperty ;
+                        rdfs:domain ecommerce:Client ;
+                        rdfs:range ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#promotionDe
+ecommerce:promotionDe rdf:type owl:ObjectProperty ;
+                      rdfs:domain ecommerce:Promotion ;
+                      rdfs:range ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#redigeAvis
+ecommerce:redigeAvis rdf:type owl:ObjectProperty ;
+                     rdfs:domain ecommerce:Client ;
+                     rdfs:range ecommerce:Avis .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#regle
+ecommerce:regle rdf:type owl:ObjectProperty ;
+                rdfs:domain ecommerce:Paiement ;
+                rdfs:range ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#sousCategorieDe
+ecommerce:sousCategorieDe rdf:type owl:ObjectProperty ;
+                          rdfs:domain ecommerce:Categorie ;
+                          rdfs:range ecommerce:Categorie .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#vend
+ecommerce:vend rdf:type owl:ObjectProperty ;
+               rdfs:domain ecommerce:Vendeur ;
+               rdfs:range ecommerce:Produit .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.exemple.org/ontologies/ecommerce#dateCommande
+ecommerce:dateCommande rdf:type owl:DatatypeProperty ,
+                                owl:FunctionalProperty ;
+                       rdfs:domain ecommerce:Commande ;
+                       rdfs:range xsd:dateTime .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#email
+ecommerce:email rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain ecommerce:Personne ;
+                rdfs:range xsd:string .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#montantTotal
+ecommerce:montantTotal rdf:type owl:DatatypeProperty ,
+                                owl:FunctionalProperty ;
+                       rdfs:domain ecommerce:Commande ;
+                       rdfs:range xsd:decimal .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#nom
+ecommerce:nom rdf:type owl:DatatypeProperty ,
+                       owl:FunctionalProperty ;
+              rdfs:domain ecommerce:Personne ;
+              rdfs:range xsd:string .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#nomProduit
+ecommerce:nomProduit rdf:type owl:DatatypeProperty ,
+                              owl:FunctionalProperty ;
+                     rdfs:domain ecommerce:Produit ;
+                     rdfs:range xsd:string .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#note
+ecommerce:note rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain ecommerce:Avis ;
+               rdfs:range xsd:integer .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#prenom
+ecommerce:prenom rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ecommerce:Personne ;
+                 rdfs:range xsd:string .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#prix
+ecommerce:prix rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain ecommerce:Produit ;
+               rdfs:range xsd:decimal .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#statutCommande
+ecommerce:statutCommande rdf:type owl:DatatypeProperty ,
+                                  owl:FunctionalProperty ;
+                         rdfs:domain ecommerce:Commande ;
+                         rdfs:range xsd:string .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#stock
+ecommerce:stock rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain ecommerce:ProduitPhysique .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.exemple.org/ontologies/ecommerce#Adresse
+ecommerce:Adresse rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Avis
+ecommerce:Avis rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Categorie
+ecommerce:Categorie rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Client
+ecommerce:Client rdf:type owl:Class ;
+                 rdfs:subClassOf ecommerce:Personne ;
+                 owl:disjointWith ecommerce:Vendeur .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ClientActif
+ecommerce:ClientActif rdf:type owl:Class ;
+                      rdfs:subClassOf ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ClientFidele
+ecommerce:ClientFidele rdf:type owl:Class ;
+                       owl:equivalentClass [ owl:intersectionOf ( ecommerce:Client
+                                                                  [ rdf:type owl:Restriction ;
+                                                                    owl:onProperty ecommerce:passeCommande ;
+                                                                    owl:minQualifiedCardinality "3"^^xsd:nonNegativeInteger ;
+                                                                    owl:onClass ecommerce:Commande
+                                                                  ]
+                                                                ) ;
+                                             rdf:type owl:Class
+                                           ] ;
+                       rdfs:subClassOf ecommerce:Client .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Commande
+ecommerce:Commande rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#LigneDeCommande
+ecommerce:LigneDeCommande rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Livraison
+ecommerce:Livraison rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Marque
+ecommerce:Marque rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Paiement
+ecommerce:Paiement rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#PaiementALaLivraison
+ecommerce:PaiementALaLivraison rdf:type owl:Class ;
+                               rdfs:subClassOf ecommerce:Paiement .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#PaiementParCarte
+ecommerce:PaiementParCarte rdf:type owl:Class ;
+                           rdfs:subClassOf ecommerce:Paiement .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#PaiementPayPal
+ecommerce:PaiementPayPal rdf:type owl:Class ;
+                         rdfs:subClassOf ecommerce:Paiement .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Panier
+ecommerce:Panier rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Personne
+ecommerce:Personne rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Produit
+ecommerce:Produit rdf:type owl:Class ;
+                  owl:equivalentClass [ rdf:type owl:Class ;
+                                        owl:unionOf ( ecommerce:ProduitNumerique
+                                                      ecommerce:ProduitPhysique
+                                                    )
+                                      ] .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ProduitEnPromotion
+ecommerce:ProduitEnPromotion rdf:type owl:Class ;
+                             owl:equivalentClass [ owl:intersectionOf ( ecommerce:Produit
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty ecommerce:aPromotion ;
+                                                                          owl:someValuesFrom ecommerce:Promotion
+                                                                        ]
+                                                                      ) ;
+                                                   rdf:type owl:Class
+                                                 ] ;
+                             rdfs:subClassOf ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ProduitNumerique
+ecommerce:ProduitNumerique rdf:type owl:Class ;
+                           rdfs:subClassOf ecommerce:Produit ;
+                           owl:disjointWith ecommerce:ProduitPhysique .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#ProduitPhysique
+ecommerce:ProduitPhysique rdf:type owl:Class ;
+                          rdfs:subClassOf ecommerce:Produit .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Promotion
+ecommerce:Promotion rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Transporteur
+ecommerce:Transporteur rdf:type owl:Class .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Vendeur
+ecommerce:Vendeur rdf:type owl:Class ;
+                  rdfs:subClassOf ecommerce:Personne .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://dbpedia.org/resource/Hewlett-Packard
+<http://dbpedia.org/resource/Hewlett-Packard> rdf:type owl:NamedIndividual ;
+                                              owl:sameAs ecommerce:HP .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#HP
+
+###  http://dbpedia.org/resource/Tizi_Ouzou
+<http://dbpedia.org/resource/Tizi_Ouzou> rdf:type owl:NamedIndividual ;
+                                         owl:sameAs ecommerce:AdrTizi .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#AdrTizi
+
+###  http://www.exemple.org/ontologies/ecommerce#AV001
+ecommerce:AV001 rdf:type owl:NamedIndividual ,
+                         ecommerce:Avis ;
+                ecommerce:avisSur ecommerce:LaptopHP15 ;
+                ecommerce:note 5 .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#AdrTizi
+ecommerce:AdrTizi rdf:type owl:NamedIndividual ,
+                           ecommerce:Adresse .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Amina
+ecommerce:Amina rdf:type owl:NamedIndividual ,
+                         ecommerce:Client ;
+                ecommerce:passeCommande ecommerce:CMD001 ,
+                                        ecommerce:CMD002 ,
+                                        ecommerce:CMD003 ;
+                ecommerce:redigeAvis ecommerce:AV001 ;
+                ecommerce:email "amina@mail.dz" ;
+                ecommerce:nom "Benali" ;
+                ecommerce:prenom "Amina" .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#CMD001
+ecommerce:CMD001 rdf:type owl:NamedIndividual ,
+                          ecommerce:Commande ;
+                 ecommerce:aLivraison ecommerce:LIV001 ;
+                 ecommerce:contient ecommerce:LC001 ;
+                 ecommerce:estReglePar ecommerce:PAY001 ;
+                 ecommerce:dateCommande "2026-10-05T10:30:00"^^xsd:dateTime ;
+                 ecommerce:montantTotal 85000 ;
+                 ecommerce:statutCommande "Livree" .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#CMD002
+ecommerce:CMD002 rdf:type owl:NamedIndividual ,
+                          ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#CMD003
+ecommerce:CMD003 rdf:type owl:NamedIndividual ,
+                          ecommerce:Commande .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#EbookOWL
+ecommerce:EbookOWL rdf:type owl:NamedIndividual ,
+                            ecommerce:ProduitNumerique .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#HP
+ecommerce:HP rdf:type owl:NamedIndividual ,
+                      ecommerce:Marque .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Informatique
+ecommerce:Informatique rdf:type owl:NamedIndividual ,
+                                ecommerce:Categorie .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Karim
+ecommerce:Karim rdf:type owl:NamedIndividual ;
+                ecommerce:nom "Saidi" ;
+                ecommerce:prenom "Karim" .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#LC001
+ecommerce:LC001 rdf:type owl:NamedIndividual ,
+                         ecommerce:LigneDeCommande ;
+                ecommerce:concerneProduit ecommerce:LaptopHP15 .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#LIV001
+ecommerce:LIV001 rdf:type owl:NamedIndividual ,
+                          ecommerce:Livraison ;
+                 ecommerce:assureePar ecommerce:Yalidine ;
+                 ecommerce:livreA ecommerce:AdrTizi .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#LaptopHP15
+ecommerce:LaptopHP15 rdf:type owl:NamedIndividual ,
+                              ecommerce:Produit ;
+                     ecommerce:aMarque ecommerce:HP ;
+                     ecommerce:aPromotion ecommerce:PromoBF ;
+                     ecommerce:appartientACategorie ecommerce:Informatique ;
+                     ecommerce:estVenduPar ecommerce:TechDZ ;
+                     ecommerce:nom "Laptop HP 15" ;
+                     ecommerce:prix 85000 ;
+                     ecommerce:stock 12 .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#PAY001
+ecommerce:PAY001 rdf:type owl:NamedIndividual ,
+                          ecommerce:PaiementParCarte .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#PromoBF
+ecommerce:PromoBF rdf:type owl:NamedIndividual ,
+                           ecommerce:Promotion .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#SamsungA54
+ecommerce:SamsungA54 rdf:type owl:NamedIndividual ,
+                              ecommerce:ProduitPhysique .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#TechDZ
+ecommerce:TechDZ rdf:type owl:NamedIndividual ,
+                          ecommerce:Vendeur .
+
+
+###  http://www.exemple.org/ontologies/ecommerce#Yalidine
+ecommerce:Yalidine rdf:type owl:NamedIndividual ,
+                            ecommerce:Transporteur .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( ecommerce:PaiementALaLivraison
+                ecommerce:PaiementParCarte
+                ecommerce:PaiementPayPal
+              )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( ecommerce:CMD001
+                        ecommerce:CMD002
+                        ecommerce:CMD003
+                      )
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+:c rdf:type swrl:Variable .
+
+:o rdf:type swrl:Variable .
+
+[ swrla:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "R1_ClientActif" ;
+   rdf:type swrl:Imp ;
+   swrl:body [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate ecommerce:Client ;
+                           swrl:argument1 :c
+                         ] ;
+               rdf:rest [ rdf:type swrl:AtomList ;
+                          rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                      swrl:propertyPredicate ecommerce:passeCommande ;
+                                      swrl:argument1 :c ;
+                                      swrl:argument2 :o
+                                    ] ;
+                          rdf:rest [ rdf:type swrl:AtomList ;
+                                     rdf:first [ rdf:type swrl:DatavaluedPropertyAtom ;
+                                                 swrl:propertyPredicate ecommerce:statutCommande ;
+                                                 swrl:argument1 :o ;
+                                                 swrl:argument2 "Livree"
+                                               ] ;
+                                     rdf:rest rdf:nil
+                                   ]
+                        ]
+             ] ;
+   swrl:head [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate ecommerce:ClientActif ;
+                           swrl:argument1 :c
+                         ] ;
+               rdf:rest rdf:nil
+             ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
