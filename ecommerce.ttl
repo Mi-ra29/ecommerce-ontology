@@ -329,7 +329,8 @@ ecommerce:statutCommande rdf:type owl:DatatypeProperty ,
 ###  http://www.exemple.org/ontologies/ecommerce#stock
 ecommerce:stock rdf:type owl:DatatypeProperty ,
                          owl:FunctionalProperty ;
-                rdfs:domain ecommerce:ProduitPhysique .
+                rdfs:domain ecommerce:ProduitPhysique ;
+                rdfs:range xsd:integer .
 
 
 #################################################################
@@ -566,7 +567,7 @@ ecommerce:LaptopHP15 rdf:type owl:NamedIndividual ,
                      ecommerce:aPromotion ecommerce:PromoBF ;
                      ecommerce:appartientACategorie ecommerce:Informatique ;
                      ecommerce:estVenduPar ecommerce:TechDZ ;
-                     ecommerce:nom "Laptop HP 15" ;
+                     ecommerce:nomProduit "Laptop HP 15" ;
                      ecommerce:prix 85000 ;
                      ecommerce:stock 12 .
 
