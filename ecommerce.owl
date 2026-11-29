@@ -826,7 +826,7 @@
         <ecommerce:aPromotion rdf:resource="http://www.exemple.org/ontologies/ecommerce#PromoBF"/>
         <ecommerce:appartientACategorie rdf:resource="http://www.exemple.org/ontologies/ecommerce#Informatique"/>
         <ecommerce:estVenduPar rdf:resource="http://www.exemple.org/ontologies/ecommerce#TechDZ"/>
-        <ecommerce:nom>Laptop HP 15</ecommerce:nom>
+        <ecommerce:nomProduit>Laptop HP 15</ecommerce:nomProduit>
         <ecommerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">85000</ecommerce:prix>
         <ecommerce:stock rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</ecommerce:stock>
     </owl:NamedIndividual>
